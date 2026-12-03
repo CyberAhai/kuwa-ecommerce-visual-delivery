@@ -1,0 +1,96 @@
+{
+  "project": {
+    "id": "kuwa-demo-loop-case-r01",
+    "title": "虚构工单 · LOOP 随身收纳盒",
+    "referenceLabel": "示例参考",
+    "resultLabel": "示例实导"
+  },
+  "images": {
+    "main-ref": "images/main-ref.png",
+    "main-square": "images/main-square.png",
+    "main-portrait": "images/main-portrait.png",
+    "main-wide": "images/main-wide.png",
+    "sku-ref": "images/sku-ref.png",
+    "sku-blue": "images/sku-blue.png",
+    "detail-ref-01": "images/detail-ref-01.png",
+    "detail-01": "images/detail-01.png",
+    "detail-ref-02": "images/detail-ref-02.png",
+    "detail-02": "images/detail-02.png",
+    "detail-ref-03": "images/detail-ref-03.png"
+  },
+  "rows": [
+    {
+      "id": "main-square",
+      "group": "主图",
+      "title": "主图 01 · 1:1",
+      "refs": [
+        "main-ref"
+      ],
+      "out": "main-square",
+      "note": "方图核对主体居中与文字安全边距。",
+      "setId": "01"
+    },
+    {
+      "id": "main-portrait",
+      "group": "主图",
+      "title": "主图 01 · 3:4",
+      "refs": [
+        "main-ref"
+      ],
+      "out": "main-portrait",
+      "note": "竖版核对主体比例。",
+      "setId": "01"
+    },
+    {
+      "id": "main-wide",
+      "group": "主图",
+      "title": "主图 01 · 4:3",
+      "refs": [
+        "main-ref"
+      ],
+      "out": "main-wide",
+      "note": "横版核对主体和文案间距。",
+      "setId": "01"
+    },
+    {
+      "id": "sku-blue",
+      "group": "SKU",
+      "title": "SKU 01 · 雾蓝",
+      "refs": [
+        "sku-ref"
+      ],
+      "out": "sku-blue",
+      "note": "核对色名与示意色。"
+    },
+    {
+      "id": "detail-01",
+      "group": "详情页",
+      "title": "详情 01 · 开合示意",
+      "refs": [
+        "detail-ref-01"
+      ],
+      "out": "detail-01",
+      "note": "核对切片标题和部件位置。"
+    },
+    {
+      "id": "detail-02",
+      "group": "详情页",
+      "title": "详情 02 · 内部分区",
+      "refs": [
+        "detail-ref-02"
+      ],
+      "out": "detail-02",
+      "note": "滚动查看第二张切片。"
+    },
+    {
+      "id": "detail-03",
+      "group": "详情页",
+      "title": "详情 03 · 尺寸页（排除）",
+      "refs": [
+        "detail-ref-03"
+      ],
+      "out": null,
+      "note": "尺寸资料未提供，本次略过。"
+    }
+  ]
+}
