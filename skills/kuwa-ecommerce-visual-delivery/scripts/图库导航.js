@@ -51,7 +51,7 @@ function updateItem(list){
  $('prev').disabled=idx<=0;$('next').disabled=idx>=list.length-1;$('pick').selectedIndex=current?idx:-1;
  $('votes').replaceChildren(...statuses.map(s=>{const b=btn(s==='未审'?'清除决定':s,()=>{write(s,$('memo').value);render()});b.disabled=!current;b.dataset.review=s;b.setAttribute('aria-pressed',!!current&&s!=='未审'&&value(current).status===s);return b}));
  [...rail.children].forEach((b,i)=>{b.classList.toggle('selected',i===idx);b.setAttribute('aria-current',i===idx?'true':'false');b.lastChild.textContent=value(list[i]).status});
- const active=rail.children[idx];if(active){const a=active.getBoundingClientRect(),p=rail.getBoundingClientRect();if(matchMedia('(max-width:760px)').matches){if(a.left<p.left||a.right>p.right)rail.scrollLeft+=a.left-p.left}else if(a.top<p.top||a.bottom>p.bottom)rail.scrollTop+=a.top-p.top}
+ const active=rail.children[idx];if(active){const a=active.getBoundingClientRect(),p=rail.getBoundingClientRect();if(matchMedia('(max-width:760px), (max-width:1000px) and (orientation:portrait)').matches){if(a.left<p.left||a.right>p.right)rail.scrollLeft+=a.left-p.left}else if(a.top<p.top||a.bottom>p.bottom)rail.scrollTop+=a.top-p.top}
  drawFiles();summary()
 }
 function populateRail(list){
