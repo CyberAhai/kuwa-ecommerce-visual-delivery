@@ -6,6 +6,10 @@
 
 ![虚构商品 LOOP 随身收纳盒的方形示例实导](examples/offline-demo/images/main-square.png)
 
+## 工单三件套公开测试 v1.1.0-beta.1
+
+新增取规、接单锁单、工程制作和交付验收四个同级 Skill。[公开测试说明](docs/public-beta.md) · [一键安装提示词](docs/install-public-beta.md)
+
 ## 快速体验
 
 下载 [示范 HTML](examples/offline-demo/review.html) 后，在桌面浏览器中打开本地文件。GitHub 文件页可用于下载，交互在浏览器打开本地 HTML 后运行。示范 HTML 内嵌全部图片和脚本，单独分发即可审片。第一次使用可跟做[零基础练习](docs/review-demo.md)，从给五个图位写意见开始，到集中交给 AI 返修并开下一轮复审。

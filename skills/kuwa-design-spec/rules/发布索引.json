@@ -1,0 +1,18 @@
+{
+  "workflowVersion": 2,
+  "flow": [
+    "流程/01.md",
+    "流程/02.md",
+    "流程/03.md"
+  ],
+  "standard": "交付标准/04.md",
+  "review": [
+    "复核/11.md",
+    "复核/12.md"
+  ],
+  "brands": {},
+  "acceptance": {
+    "guide": "交付标准/终检.md",
+    "script": "交付标准/交付清单终检.py"
+  }
+}
